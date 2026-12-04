@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://shikharm099-lab.github.io/forensic-kit/sitemap.xml
